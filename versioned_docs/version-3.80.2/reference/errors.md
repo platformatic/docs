@@ -46,7 +46,7 @@
 
 ### PLT_GATEWAY_INVALID_HEADERS_OVERRIDE
 
-**Message:** getHeadersOverride must return request and response header objects with string or string-array values.
+**Message:** getHeadersOverride must return request and response header objects with string, string-array or null values.
 
 ### PLT_GATEWAY_INVALID_OPENAPI_SCHEMA
 
@@ -143,6 +143,10 @@
 ### PLT_DB_MIGRATE_ERROR
 
 **Message:** Missing "migrations" section in config file
+
+### PLT_DB_OUT_OF_ORDER_MIGRATIONS_ERROR
+
+**Message:** Found migrations below the current database version %s that are not recorded as applied: %s. See the "migrations.outOfOrder" option.
 
 ### PLT_DB_MIGRATIONS_TO_APPLY_ERROR
 
